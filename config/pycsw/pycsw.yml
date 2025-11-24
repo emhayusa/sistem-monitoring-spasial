@@ -72,7 +72,7 @@ metadata:
 
     provider:
         name: "Kementerian"
-        url: https://geoportal.jatengprov.go.id
+        url: https://geoportal.kemenkoipk.go.id
 
     contact:
         name: "Lastname, Firstname"
@@ -107,7 +107,7 @@ metadata:
             end: YYYY-MM-DD
 
 repository:
-    database: postgresql://postgres:postgre5@db-app/palapa_app
+    database: postgresql://postgres:postgre5@db-app/sistem_monitor_app
     table: records
     #mappings:
     #filter:

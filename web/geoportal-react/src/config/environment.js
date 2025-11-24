@@ -7,9 +7,9 @@ const environment = {
 
 if (process.env.REACT_APP_ENV === "development") {
   environment.baseUrl = "http://localhost/main/";  // Sesuai dengan WEBSERVER_CONNECTION_PORT=80
-  environment.api = "http://localhost:8162/api/";  // Sesuai dengan API_NODE_CONNECTION_PORT=8162
-  environment.csw = "http://localhost:8163/csw";  // Sesuai dengan PYCSW_CONNECTION_PORT=8163
-  environment.geoserver = "http://localhost:81/geoserver/";  // Sesuai dengan GEOSERVER_CONNECTION_PORT=81
+  environment.api = "http://localhost/api/";  // Sesuai dengan API_NODE_CONNECTION_PORT=8162
+  environment.csw = "http://localhost/csw";  // Sesuai dengan PYCSW_CONNECTION_PORT=8163
+  environment.geoserver = "http://localhost/geoserver/";  // Sesuai dengan GEOSERVER_CONNECTION_PORT=81
 }
 
 if (process.env.REACT_APP_ENV === "staging") {

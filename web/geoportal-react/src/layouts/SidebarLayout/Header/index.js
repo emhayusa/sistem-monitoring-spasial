@@ -78,7 +78,7 @@ function Header() {
           //<HeaderMenu />
         }
         <TypographyH1 sx={{ mb: 2 }} variant="h1">
-          Tata Kelola DG/IG Simpul Jaringan
+          Tata Kelola Monitoring DG/IG
         </TypographyH1>
       </Stack>
       <Box display="flex" alignItems="center">

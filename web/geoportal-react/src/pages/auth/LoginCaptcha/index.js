@@ -105,7 +105,7 @@ const App = () => {
           <Logo />
           <br />
           <Card
-            title="Masuk ke Palapa"
+            title="Masuk ke Sistem"
             style={{ width: 450, textAlign: "center" }}
           >
             <Form

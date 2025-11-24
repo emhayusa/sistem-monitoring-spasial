@@ -103,14 +103,14 @@ function App() {
         <title>
           {siteSetting?.name 
             ? `${siteSetting.name} | Tata Kelola` 
-            : 'Geoportal Palapa | Tata Kelola'
+            : 'Sistem Monitoring Spasial | Tata Kelola'
           }
         </title>
         <meta 
           name="description" 
           content={
             siteSetting?.deskripsi || 
-            'Geoportal Palapa'
+            'Sistem Monitoring Spasial'
           } 
         />
       </Helmet>

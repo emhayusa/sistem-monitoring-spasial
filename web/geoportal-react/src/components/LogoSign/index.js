@@ -116,12 +116,12 @@ function Logo() {
     }, []);
 
   return (
-    <TooltipWrapper title="Geoportal Palapa" arrow>
+    <TooltipWrapper title="Sistem Monitoring Spasial" arrow>
       <LogoWrapper to="/">
         <LogoSignWrapper>
           <img
             src={`${environment.api}site-settings/logo`}
-            alt={`Logo ${siteSetting?.name || 'Geoportal Palapa'}`}
+            alt={`Logo ${siteSetting?.name || 'Sistem Monitoring Spasial'}`}
             width="72px"
           />
           <Typography
@@ -136,7 +136,7 @@ function Logo() {
               whiteSpace: 'nowrap',
             }}
           >
-            Palapa v5.0
+            Sistem Monitoring Spasial v1.0
           </Typography>
         </LogoSignWrapper>
       </LogoWrapper>
