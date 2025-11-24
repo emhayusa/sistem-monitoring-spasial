@@ -1,0 +1,93 @@
+[
+  {
+    "name": "KODE",
+    "type": "string",
+    "length": 10,
+    "description": "Kode unik objek geografis (10 karakter) sesuai standar KUGI",
+    "required": true,
+    "alias": "Kode Unsur"
+  },
+  {
+    "name": "NAMOBJ",
+    "type": "string",
+    "length": 250,
+    "description": "Nama objek geografis (misal: nama sungai, jalan, kecamatan)",
+    "required": true,
+    "alias": "Nama Objek"
+  },
+  {
+    "name": "TIPADM",
+    "type": "integer",
+    "description": "Tipe administrasi (1: Kelurahan, 2: Desa, dsb.)",
+    "required": true,
+    "alias": "Tipe Administrasi"
+  },
+  {
+    "name": "WADMKC",
+    "type": "string",
+    "length": 50,
+    "description": "Nama wilayah administrasi kecamatan",
+    "required": true,
+    "alias": "Nama Wilayah"
+  },
+  {
+    "name": "WADMKD",
+    "type": "string",
+    "length": 50,
+    "description": "Nama wilayah administrasi kelurahan/desa",
+    "required": true,
+    "alias": "Nama Wilayah"
+  },
+  {
+    "name": "LUASWH",
+    "type": "double",
+    "description": "Luas wilayah menurut peraturan (hektar)",
+    "required": true,
+    "alias": "Luas Wilayah"
+  },
+  {
+    "name": "SHAPE",
+    "type": "geometry",
+    "description": "Geometri objek (polygon, line, point)",
+    "required": true,
+    "alias": "Geometri"
+  },
+  {
+    "name": "SHAPE_Area",
+    "type": "double",
+    "description": "Luas area geometri (meter persegi)",
+    "required": false,
+    "alias": "Geometri"
+  },
+  {
+    "name": "SHAPE_Length",
+    "type": "double",
+    "description": "Panjang geometri (meter)",
+    "required": false,
+    "alias": "Geometri"
+  },
+  {
+    "name": "REMARK",
+    "type": "string",
+    "length": 250,
+    "description": "Catatan tambahan mengenai objek",
+    "required": false,
+    "alias": "Catatan"
+  },
+  {
+    "name": "METADATA",
+    "type": "string",
+    "length": 50,
+    "description": "Kode atau referensi metadata objek",
+    "required": false,
+    "alias": "Metadata"
+  },
+  {
+    "name": "SRS_ID",
+    "type": "string",
+    "length": 50,
+    "description": "Spatial Reference System Identifier",
+    "required": false,
+    "alias": "Referensi Spasial"
+  }
+]
